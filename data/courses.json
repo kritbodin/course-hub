@@ -246,6 +246,54 @@
         { "week": 15, "chapter": "บทที่ 6", "topic": "วงจรนับสิบ และวงจรนับมอดูลัสอื่น (mod-N) + ทบทวนบทที่ 4–6", "has_workshop": true, "note": "Workshop 4: วงจรนับ 0–9 · แบบทดสอบท้ายบทที่ 6" },
         { "week": 16, "chapter": "", "topic": "สอบปลายภาค (บทที่ 4–6)", "has_workshop": false, "note": "สอบปลายภาค · 30 คะแนน" }
       ]
+    },
+    {
+      "code": "4123318",
+      "name": "การทดสอบซอฟต์แวร์ (Software Testing)",
+      "schedule": "บรรยาย 2 ชม. + ปฏิบัติ 2 ชม./สัปดาห์ (แจ้งวัน/เวลา/ห้องในกลุ่ม)",
+      "teams_link": "",
+      "textbooks": [
+        "G. J. Myers, C. Sandler and T. Badgett, \"The Art of Software Testing\", 3rd ed., Wiley, 2011.",
+        "P. Ammann and J. Offutt, \"Introduction to Software Testing\", 2nd ed., Cambridge University Press, 2016.",
+        "ISTQB, \"Certified Tester Foundation Level (CTFL) Syllabus\", Version 4.0, 2023.",
+        "ISO/IEC/IEEE 29119-3, \"Software Testing — Part 3: Test Documentation\"."
+      ],
+      "grading": [
+        {
+          "label": "คะแนนเก็บ (ใบงาน 4 ใบ)",
+          "score": 40
+        },
+        {
+          "label": "กลางภาค",
+          "score": 20
+        },
+        {
+          "label": "จิตพิสัย",
+          "score": 10
+        },
+        {
+          "label": "ปลายภาค",
+          "score": 30
+        }
+      ],
+      "weeks": [
+        { "week": 1, "chapter": "บทที่ 1", "topic": "แนวคิดการทดสอบซอฟต์แวร์ — แนะนำรายวิชา, ติดตั้ง Python / VS Code / Git", "has_workshop": false, "note": "จัดกลุ่ม 3–4 คน" },
+        { "week": 2, "chapter": "บทที่ 2", "topic": "วงจรชีวิตของการทดสอบ — SDLC, V-Model, STLC", "has_workshop": false, "note": "" },
+        { "week": 3, "chapter": "บทที่ 3", "topic": "ระดับและประเภทของการทดสอบ — Unit, Integration, System, Acceptance, Regression", "has_workshop": false, "note": "" },
+        { "week": 4, "chapter": "บทที่ 4", "topic": "การทดสอบแบบกล่องดำ (1) — Equivalence Partitioning, Boundary Value Analysis", "has_workshop": false, "note": "" },
+        { "week": 5, "chapter": "บทที่ 4", "topic": "การทดสอบแบบกล่องดำ (2) — Decision Table, State Transition, Use Case", "has_workshop": true, "note": "สั่งใบงานที่ 1" },
+        { "week": 6, "chapter": "บทที่ 5", "topic": "การทดสอบแบบกล่องขาว (1) — Control Flow Graph, Cyclomatic Complexity", "has_workshop": false, "note": "ส่งใบงานที่ 1" },
+        { "week": 7, "chapter": "บทที่ 5", "topic": "การทดสอบแบบกล่องขาว (2) — Path / Condition Coverage, coverage.py", "has_workshop": true, "note": "สั่งใบงานที่ 2" },
+        { "week": 8, "chapter": "", "topic": "สอบกลางภาคเรียน (บทที่ 1–5)", "has_workshop": false, "note": "สอบกลางภาค · ส่งใบงานที่ 2" },
+        { "week": 9, "chapter": "บทที่ 6", "topic": "การวางแผนการทดสอบ — Test Plan, Risk-based Testing, Entry / Exit Criteria", "has_workshop": false, "note": "" },
+        { "week": 10, "chapter": "บทที่ 7", "topic": "การออกแบบกรณีทดสอบและเอกสารการทดสอบ — Test Case, RTM, Manual Testing, Bug Report", "has_workshop": true, "note": "สั่งใบงานที่ 3" },
+        { "week": 11, "chapter": "บทที่ 8", "topic": "การทดสอบแบบอัตโนมัติ (1) — Test Pyramid, pytest, fixture, parametrize, mock", "has_workshop": false, "note": "ส่งใบงานที่ 3" },
+        { "week": 12, "chapter": "บทที่ 8", "topic": "การทดสอบแบบอัตโนมัติ (2) — UI / Web Automation ด้วย Playwright", "has_workshop": false, "note": "" },
+        { "week": 13, "chapter": "บทที่ 8", "topic": "การทดสอบแบบอัตโนมัติ (3) — API Testing, Continuous Integration (GitHub Actions)", "has_workshop": true, "note": "สั่งใบงานที่ 4" },
+        { "week": 14, "chapter": "", "topic": "การทดสอบที่ไม่ใช่ฟังก์ชัน — Performance, Security, Usability และ AI ช่วยทดสอบ", "has_workshop": false, "note": "" },
+        { "week": 15, "chapter": "", "topic": "Test Summary Report, นำเสนอใบงานที่ 4 และทบทวน", "has_workshop": false, "note": "ส่ง/นำเสนอใบงานที่ 4" },
+        { "week": 16, "chapter": "", "topic": "สอบปลายภาคเรียน (บทที่ 6–8 และเนื้อหาสะสม)", "has_workshop": false, "note": "สอบปลายภาค" }
+      ]
     }
   ]
 }
